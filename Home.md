@@ -4,7 +4,7 @@ Welcome to the Genovios wiki!
 
 ## Fetch API
 
-> get data from `.sjojjj` with a static front end
+> Used to get data from a `.json` file and display on a static front end.
 
 Source: [MDN: Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API)
 
