@@ -1,4 +1,5 @@
-The following code was created in order to fulfill the role of an Honors addition to this project:
+The following code was created in order to fulfill the role of an Honors addition to this project. 
+This code is used to allow the user to add skills to the dev profile by completing a form on the dev page.
 
 ```html
 <h2>Add a Skill</h2>
@@ -34,3 +35,5 @@ The following code was created in order to fulfill the role of an Honors additio
         this.reset();
     });
 ```
+Code work was determined by the following brainstorming image:
+![honorsBrainstormImage](https://github.com/user-attachments/assets/ffcc464c-2fa9-45f1-ae44-245d6d247ca4)
